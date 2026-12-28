@@ -1,0 +1,58 @@
+{
+    "name": "meshgcode",
+    "version": "1.0.0",
+    "description": "G-code reader",
+    "filters": [
+        "gcodedmx"
+    ],
+    "help": "This filter reads the paths of 3D printers and milling machines (G-code) and passes them on to mesh3d, which draws them as a picture or as an interactive scene.",
+    "support": [
+        "image"
+    ],
+    "sources": "https://github.com/Bevara/meshgcode",
+    "projects": [
+        "gpac"
+    ],
+    "filter_source": {
+        "gcodedmx": "dmx_gcode.c"
+    },
+    "extension": {
+        "gcode": "img",
+        "gco": "img",
+        "ngc": "img",
+        "cnc": "img",
+        "tap": "img"
+    },
+    "dependencies": {
+        "bevara:mesh3d": "^1.7.0"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_minimal_1.0.8",
+        "mm_solver_minimal_1.0.9",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.10",
+        "mm_solver_1.0.11",
+        "mm_solver_1.0.14",
+        "mm_solver_1.0.15",
+        "mm_solver_1.0.17",
+        "mm_solver_1.0.18",
+        "mm_solver_1.0.19"
+    ],
+    "patents": {
+        "status": "royalty-free",
+        "note": "G-code is the text language of RS-274 and ISO 6983",
+        "checked": "2026-12-28"
+    },
+    "Format": [
+        "G-code"
+    ]
+}
